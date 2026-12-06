@@ -1,0 +1,222 @@
+[
+  {
+    "id": "dead_tickets_phonetic_s1",
+    "group": "",
+    "condition": "",
+    "ultrabert_log_odds": 16.231414794921875,
+    "passage_scores": [
+      16.231414794921875
+    ],
+    "passage_tokens": [
+      935
+    ],
+    "passage_flags": [
+      -7.64111091660613
+    ],
+    "total_tokens": 935,
+    "over_1pct_flag": true,
+    "over_zero": true,
+    "guard_warnings": [],
+    "phonetics": {
+      "n_words": 706.0,
+      "n_sentences": 45.0,
+      "n_paragraphs": 19.0,
+      "oov_rate": 0.018413597733711047,
+      "inter_stress_npvi": 52.63259864782706,
+      "stress_density": 0.4309031556039173,
+      "stress_clash_rate": 0.11437908496732026,
+      "stress_lapse_rate": 0.22415669205658323,
+      "alternating_6plus_rate": 0.2426550598476605,
+      "max_alternating_run": 13.0,
+      "sent_len_mean": 15.688888888888888,
+      "sent_len_cv": 0.7835102056912194,
+      "sent_len_npvi": 80.36026235474247,
+      "sent_len_p90_p10": 7.5,
+      "breath_unit_mean": 7.278350515463917,
+      "breath_unit_cv": 0.7261469280535369,
+      "breath_unit_npvi": 88.54224398276757,
+      "para_len_mean": 37.1578947368421,
+      "para_len_cv": 0.7467451112669147,
+      "feminine_ending_rate": 0.36363636363636365,
+      "terminal_foot_entropy": 2.911930565179332,
+      "sonority_mean": 3.639233652644731,
+      "sonority_step_mean": 3.1232083333333334,
+      "crystal_euphony_rate": 0.3016194331983806,
+      "cluster_per_100syl": 3.5908596300326443,
+      "lax_vowel_ratio": 0.5179542981501633,
+      "local_alliteration_rate": 0.06518010291595197,
+      "local_assonance_rate": 0.0634648370497427,
+      "function_word_ratio": 0.4915014164305949,
+      "slack_marker_per_1k": 31.161473087818695,
+      "parataxis_per_100w": 2.26628895184136,
+      "cumulative_long_sent_rate": 0.17777777777777778,
+      "the_opener_rate": 0.0,
+      "dialogue_choreo_rate": 0.26666666666666666
+    }
+  },
+  {
+    "id": "dead_tickets_phonetic_s2",
+    "group": "",
+    "condition": "",
+    "ultrabert_log_odds": 16.600528717041016,
+    "passage_scores": [
+      16.600528717041016
+    ],
+    "passage_tokens": [
+      1263
+    ],
+    "passage_flags": [
+      -8.280890216915717
+    ],
+    "total_tokens": 1263,
+    "over_1pct_flag": true,
+    "over_zero": true,
+    "guard_warnings": [],
+    "phonetics": {
+      "n_words": 981.0,
+      "n_sentences": 69.0,
+      "n_paragraphs": 26.0,
+      "oov_rate": 0.00815494393476045,
+      "inter_stress_npvi": 52.92248631871271,
+      "stress_density": 0.4448669201520912,
+      "stress_clash_rate": 0.1126331811263318,
+      "stress_lapse_rate": 0.19239543726235742,
+      "alternating_6plus_rate": 0.2737642585551331,
+      "max_alternating_run": 15.0,
+      "sent_len_mean": 14.217391304347826,
+      "sent_len_cv": 0.742332299978616,
+      "sent_len_npvi": 72.24251530650444,
+      "sent_len_p90_p10": 9.0,
+      "breath_unit_mean": 7.213235294117647,
+      "breath_unit_cv": 0.724161058991908,
+      "breath_unit_npvi": 63.424884983549475,
+      "para_len_mean": 37.73076923076923,
+      "para_len_cv": 0.6473500425089908,
+      "feminine_ending_rate": 0.4057971014492754,
+      "terminal_foot_entropy": 2.8212307115778854,
+      "sonority_mean": 3.639826338639653,
+      "sonority_step_mean": 3.0949623624782863,
+      "crystal_euphony_rate": 0.31542056074766356,
+      "cluster_per_100syl": 2.20532319391635,
+      "lax_vowel_ratio": 0.5338403041825095,
+      "local_alliteration_rate": 0.0743321718931475,
+      "local_assonance_rate": 0.07897793263646923,
+      "function_word_ratio": 0.45769622833843016,
+      "slack_marker_per_1k": 15.290519877675841,
+      "parataxis_per_100w": 3.058103975535168,
+      "cumulative_long_sent_rate": 0.13043478260869565,
+      "the_opener_rate": 0.0,
+      "dialogue_choreo_rate": 0.6666666666666666
+    }
+  },
+  {
+    "id": "dead_tickets_phonetic_s3",
+    "group": "",
+    "condition": "",
+    "ultrabert_log_odds": 16.041099548339844,
+    "passage_scores": [
+      16.041099548339844
+    ],
+    "passage_tokens": [
+      1210
+    ],
+    "passage_flags": [
+      -8.189679253654642
+    ],
+    "total_tokens": 1210,
+    "over_1pct_flag": true,
+    "over_zero": true,
+    "guard_warnings": [],
+    "phonetics": {
+      "n_words": 929.0,
+      "n_sentences": 70.0,
+      "n_paragraphs": 26.0,
+      "oov_rate": 0.00968783638320775,
+      "inter_stress_npvi": 52.06171899933701,
+      "stress_density": 0.44435146443514645,
+      "stress_clash_rate": 0.12646566164154105,
+      "stress_lapse_rate": 0.198326359832636,
+      "alternating_6plus_rate": 0.24937238493723848,
+      "max_alternating_run": 13.0,
+      "sent_len_mean": 13.271428571428572,
+      "sent_len_cv": 0.7472205028394528,
+      "sent_len_npvi": 78.2715946210893,
+      "sent_len_p90_p10": 13.5,
+      "breath_unit_mean": 6.781021897810219,
+      "breath_unit_cv": 0.8070828500795102,
+      "breath_unit_npvi": 76.6576021742786,
+      "para_len_mean": 35.73076923076923,
+      "para_len_cv": 0.5838488827520414,
+      "feminine_ending_rate": 0.5151515151515151,
+      "terminal_foot_entropy": 2.691464866720876,
+      "sonority_mean": 3.556145251396648,
+      "sonority_step_mean": 3.1392735175411364,
+      "crystal_euphony_rate": 0.28860384805130734,
+      "cluster_per_100syl": 2.092050209205021,
+      "lax_vowel_ratio": 0.5263598326359833,
+      "local_alliteration_rate": 0.05613577023498695,
+      "local_assonance_rate": 0.09138381201044386,
+      "function_word_ratio": 0.4790096878363832,
+      "slack_marker_per_1k": 24.757804090419807,
+      "parataxis_per_100w": 2.583423035522067,
+      "cumulative_long_sent_rate": 0.12857142857142856,
+      "the_opener_rate": 0.0,
+      "dialogue_choreo_rate": 0.6
+    }
+  },
+  {
+    "id": "dead_tickets_phonetic_s4",
+    "group": "",
+    "condition": "",
+    "ultrabert_log_odds": 15.039993286132812,
+    "passage_scores": [
+      15.039993286132812
+    ],
+    "passage_tokens": [
+      890
+    ],
+    "passage_flags": [
+      -7.53616477684619
+    ],
+    "total_tokens": 890,
+    "over_1pct_flag": true,
+    "over_zero": true,
+    "guard_warnings": [],
+    "phonetics": {
+      "n_words": 669.0,
+      "n_sentences": 50.0,
+      "n_paragraphs": 18.0,
+      "oov_rate": 0.007473841554559043,
+      "inter_stress_npvi": 47.57091140549793,
+      "stress_density": 0.4465478841870824,
+      "stress_clash_rate": 0.10590858416945373,
+      "stress_lapse_rate": 0.14810690423162584,
+      "alternating_6plus_rate": 0.28396436525612473,
+      "max_alternating_run": 18.0,
+      "sent_len_mean": 13.38,
+      "sent_len_cv": 0.8923516432679285,
+      "sent_len_npvi": 77.5817940457712,
+      "sent_len_p90_p10": 9.666666666666666,
+      "breath_unit_mean": 6.137614678899083,
+      "breath_unit_cv": 0.7918999803664148,
+      "breath_unit_npvi": 73.12395651989075,
+      "para_len_mean": 37.166666666666664,
+      "para_len_cv": 0.6583992050126841,
+      "feminine_ending_rate": 0.3333333333333333,
+      "terminal_foot_entropy": 2.2819308689041273,
+      "sonority_mean": 3.599198650358499,
+      "sonority_step_mean": 3.152616033755274,
+      "crystal_euphony_rate": 0.2878479293957909,
+      "cluster_per_100syl": 2.5612472160356345,
+      "lax_vowel_ratio": 0.5289532293986637,
+      "local_alliteration_rate": 0.05225225225225225,
+      "local_assonance_rate": 0.09549549549549549,
+      "function_word_ratio": 0.47085201793721976,
+      "slack_marker_per_1k": 7.473841554559043,
+      "parataxis_per_100w": 2.9895366218236172,
+      "cumulative_long_sent_rate": 0.16,
+      "the_opener_rate": 0.0,
+      "dialogue_choreo_rate": 0.5833333333333334
+    }
+  }
+]

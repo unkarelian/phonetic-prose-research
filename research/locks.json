@@ -1,0 +1,74 @@
+{
+  "locked_files": {
+    "/home/aureal/phonetic-prose-research/research/PROTOCOL.md": {
+      "sha256": "c2bb5853d4026d7e6940a79740f4cd73888a4cc36cb188ce158495ab8c32308b",
+      "locked_at_utc": "2026-12-05T14:28:26Z",
+      "git_commit": "29eca0ed3f8f",
+      "git_dirty": "dirty",
+      "size_bytes": 8448
+    },
+    "/home/aureal/phonetic-prose-research/research/MODEL_INFO_SHEET.md": {
+      "sha256": "1a06ac58886bf366fd923823c9ff922f60c3f4c971c9ddca37db6f7271de80a9",
+      "locked_at_utc": "2026-12-05T14:22:49Z",
+      "git_commit": "nogit",
+      "git_dirty": "unknown",
+      "size_bytes": 3021
+    },
+    "/home/aureal/phonetic-prose-research/research/splits.json": {
+      "sha256": "c275911e88cdd0530ded972dfd587dddca1da40191148972070665a038e72741",
+      "locked_at_utc": "2026-12-05T14:22:49Z",
+      "git_commit": "nogit",
+      "git_dirty": "unknown",
+      "size_bytes": 1208
+    },
+    "/home/aureal/phonetic-prose-research/research/blind_test_outlines.json": {
+      "sha256": "4cdabaf25a8f2f82661709b36d83129be1d0ae9b354b1c4fa93d5a0c81f4fa97",
+      "locked_at_utc": "2026-12-05T14:22:49Z",
+      "git_commit": "nogit",
+      "git_dirty": "unknown",
+      "size_bytes": 44288
+    },
+    "/home/aureal/phonetic-prose-research/research/sealed_test_refs.json": {
+      "sha256": "b79020f11ba1abc7ef99a00d83d9a538ee687ade5b0c25c151a2c1a5c3eab924",
+      "locked_at_utc": "2026-12-05T14:22:49Z",
+      "git_commit": "nogit",
+      "git_dirty": "unknown",
+      "size_bytes": 169294
+    },
+    "/home/aureal/phonetic-prose-research/PHONETIC_FRAMEWORK.md": {
+      "sha256": "5fbba3f03a2de13ba651e5330fe12e17b183990781439f3d49a987a48633c31c",
+      "locked_at_utc": "2026-12-05T14:22:49Z",
+      "git_commit": "nogit",
+      "git_dirty": "unknown",
+      "size_bytes": 5565
+    },
+    "/home/aureal/phonetic-prose-research/src/eval_ultrabert.py": {
+      "sha256": "f65b197775e70fba8bbd64706e70c7020c48e405c5e6f45e71d531d0027766d7",
+      "locked_at_utc": "2026-12-05T14:22:49Z",
+      "git_commit": "nogit",
+      "git_dirty": "unknown",
+      "size_bytes": 4130
+    },
+    "/home/aureal/phonetic-prose-research/src/phonetics.py": {
+      "sha256": "1f00d0fba97554de5c608b31b0dd5c711a3a1b1a8db01a8147c470309eff6664",
+      "locked_at_utc": "2026-12-05T14:22:49Z",
+      "git_commit": "nogit",
+      "git_dirty": "unknown",
+      "size_bytes": 16737
+    },
+    "/home/aureal/phonetic-prose-research/src/acoustic_wav.py": {
+      "sha256": "13c7e357268a2d1d0f110950ea7fdf5d625b3fdc2de21042aac2308bb99d89c5",
+      "locked_at_utc": "2026-12-05T14:22:49Z",
+      "git_commit": "nogit",
+      "git_dirty": "unknown",
+      "size_bytes": 4449
+    },
+    "/home/aureal/phonetic-prose-research/src/run_experiment.py": {
+      "sha256": "eb7929edf364e795707d7be8c382a7a6a4475a6f98e2c3d4c0eff06a6dcef514",
+      "locked_at_utc": "2026-12-05T14:28:26Z",
+      "git_commit": "29eca0ed3f8f",
+      "git_dirty": "dirty",
+      "size_bytes": 17201
+    }
+  }
+}

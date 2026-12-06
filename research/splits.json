@@ -1,0 +1,51 @@
+{
+  "seed": 20261205,
+  "n_val_exploratory": 32,
+  "n_val_smoke": 4,
+  "n_test_confirmatory": 16,
+  "test_scene_ids": [
+    "1d80728cdfcd",
+    "825eb5cd3d14",
+    "e33194af4206",
+    "b341ef254f44",
+    "3530f05f3018",
+    "7c7cadf32a6f",
+    "dd95327b3df8",
+    "15a5b301dae0",
+    "88c663daa3c2",
+    "dd9c4ac5ef78",
+    "10a133091a99",
+    "25fc252671e9",
+    "971ca142fe9b",
+    "a495bf9eb5ae",
+    "41393e8e5383",
+    "c6a5d6333bfa"
+  ],
+  "test_genres": {
+    "spy thriller": 1,
+    "coming-of-age": 1,
+    "horror": 1,
+    "literary fiction": 1,
+    "science fiction thriller": 1,
+    "planetary romance": 1,
+    "historical fiction": 1,
+    "crime thriller": 1,
+    "young adult fantasy": 1,
+    "historical saga": 1,
+    "satirical novel": 1,
+    "historical fantasy": 1,
+    "historical romance": 1,
+    "mystery": 1,
+    "horror thriller": 1,
+    "travel literature": 1
+  },
+  "val_smoke_ids": [
+    "fa7b2074c5d5",
+    "03846d374d2f",
+    "23b512d77c95",
+    "a60854b9dcae"
+  ],
+  "zero_overlap_verified": true,
+  "blind_test_sha256": "4cdabaf25a8f2f82661709b36d83129be1d0ae9b354b1c4fa93d5a0c81f4fa97",
+  "sealed_refs_sha256": "b79020f11ba1abc7ef99a00d83d9a538ee687ade5b0c25c151a2c1a5c3eab924"
+}
